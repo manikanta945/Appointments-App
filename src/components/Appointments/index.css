@@ -1,0 +1,65 @@
+/* Write your CSS here */
+.background-container {
+  background: linear-gradient(to top, #9796f0, #fbc7d4);
+  height: 150vh;
+  display: flex;
+  flex-direction: column;
+}
+.inner-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+}
+.appointment-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.container {
+  background-color: white;
+  margin: 150px;
+  padding: 50px;
+  border-radius: 20px;
+}
+.button {
+  background-color: #8b5cf6;
+  color: white;
+  width: 100px;
+  border-radius: 9px;
+  height: 40px;
+}
+
+#date {
+  width: auto;
+}
+.appointmentList {
+  display: flex;
+  flex-wrap: wrap;
+}
+.app-starred {
+  display: flex;
+  justify-content: space-between;
+  width: auto;
+  height: 40px;
+  margin-bottom: 60px;
+  margin-top: 20px;
+}
+.Starred {
+  background-color: transparent;
+  border-color: #8b5cf6;
+  color: #8b5cf6;
+  border-radius: 10px;
+  width: 80px;
+}
+.filter-filled {
+  background-color: #8b5cf6;
+  color: white;
+}
+.filter-empty {
+  background-color: white;
+  color: #8b5cf6;
+}
+ul {
+  list-style-type: none;
+}
